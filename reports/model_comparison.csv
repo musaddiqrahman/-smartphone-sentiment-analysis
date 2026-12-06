@@ -1,0 +1,4 @@
+Model,Accuracy,Macro F1,Negative F1,Neutral F1,Positive F1
+Logistic Regression,0.83,0.6973,0.81,0.36,0.92
+Naive Bayes,0.8547,0.6258,0.82,0.14,0.92
+Linear SVM,0.8502,0.6893,0.81,0.33,0.93
